@@ -1,0 +1,417 @@
+.app-container {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #F9FAFB;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+.form-container {
+  max-width: 100%;
+  margin: 0;
+  background-color:#F9FAFB;
+  padding: 20px 24px;
+}
+
+.section {
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-family: "Samsung InterFace", sans-serif;
+  font-weight: 700;  /* Bold */
+  font-style: normal;
+  font-size: 16px;
+  line-height: 145%; /* ~23px */
+  letter-spacing: 0;
+  vertical-align: middle;
+  color: #101928;  /* background color given in your spec was #101928,                  but for text we use it as color instead of background */
+  opacity: 1;
+}
+
+
+.sub-title {
+  font-family: "Samsung InterFace", sans-serif;
+  font-weight: 700;   /* Bold */
+  font-style: normal;
+  font-size: 16px;
+  line-height: 145%;  /* ~23px */
+  letter-spacing: 0;
+  vertical-align: middle;
+  color: #101928;     /* ✅ text color */
+  opacity: 1;         /* fully visible */
+  border: 0.24px solid transparent; /* only keeps layout spec if needed */
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.label {
+font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 14px;
+color: #111827;
+line-height: 150%;
+letter-spacing: 1.5%;
+vertical-align: middle;
+
+}
+
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  /* Remove width & height so it auto-sizes */
+  font-family: 'Samsung InterFace', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #2F80ED;
+  line-height: 145%;
+  cursor: pointer;
+  white-space: nowrap;  /* prevent breaking into new line */
+}
+
+.link img {
+  width: 18.485280990600586;
+  height: 18.485280990600586;
+  opacity: 1;
+  
+}
+
+
+
+.select {
+width: 415px;
+height: 48px;
+opacity: 1;
+gap: 10px;
+border-width: 1px;
+border-radius: 5px;
+padding: 12px;
+color: #333333;
+border: 1px solid #E5E7EB;
+appearance: none;
+-webkit-appearance: none;
+-moz-appearance: none;
+background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+background-position: right 20px center;
+background-repeat: no-repeat;
+background-size: 20px 20px;
+}
+
+table {
+  
+  width: 100%;
+  max-width: 1346px;   /* your original width for desktop */
+  margin: 20px auto 0 auto;
+  border-collapse: collapse;
+  table-layout: fixed; /* keeps columns equal width */
+}
+
+th, td {
+  border: none !important;
+  padding: 8px 12px;
+  text-align: left;
+  word-wrap: break-word; /* prevent overflow */
+}
+
+.table td.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.table-container {
+  overflow-x: auto;   /* enables scroll on small screens */
+}
+
+.table th {
+  background: #EFF6FF;
+  align-items: center;
+  
+}
+
+.table th tt {
+  font-family: Samsung InterFace;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+line-height: 145%;
+letter-spacing: -0.5%;
+color: #344054;
+
+}
+
+.table tbody {
+  width: 1346px;
+  height: 62px;
+  opacity: 1;
+  border-width: 1px;
+}
+
+.table tbody tr {
+  background-color: #FFFFFF;
+  border: 1px solid #E4E7EC;
+  font-family: "Samsung InterFace", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #202224;
+  padding-right: 20px;
+}
+
+.table td {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.table thead tr {
+  background-color: #F9FAFB;
+  font-family: "Samsung InterFace", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  border: none !important;
+  box-shadow: none !important;
+  color: #344054;
+  opacity: 1;
+  padding-right: 20px;
+}
+.table thead {
+  border:1px solid #E4E7EC;
+}
+
+.table td {
+  padding: 12px;
+  vertical-align: middle;
+  border-right: 1px solid #E4E7EC;
+}
+
+.table td:last-child,
+.table th:last-child {
+  border-right: none;
+}
+
+.table .action-col {
+  text-align: center;
+  font-family: Samsung InterFace;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 14px;
+  line-height: 145%;
+  letter-spacing: -0.5%;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Buttons */
+.add-btn {
+  width: 75px;     
+  height: 38px;
+  background: url("../assets/addbtn.svg") no-repeat center center;
+  background-size: contain;   /* scale SVG properly */
+  border: none;
+  cursor: pointer;
+  opacity: 1;
+}
+
+
+.delete-btn {
+  width: 15.428586959838867px;
+  height: 16.071413040161133px;
+  background: transparent;   /* remove gray background */
+  border: none;              /* remove border /              / remove extra spacing */
+  cursor: pointer;           /* keep clickable */
+  display: flex;
+}
+
+
+
+.select option {
+  font-family: Samsung InterFace;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 145%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #101928;
+}
+
+.role-select option {
+  font-family: Samsung InterFace;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 145%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #101928;
+}
+
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2px;
+}
+
+.form-flex {
+  display: flex;
+  gap: 40px;               /* space between each column (per spec) */
+  align-items: flex-start;
+  flex-wrap: wrap;         /* keeps responsive */
+}
+
+.form-col {
+  display: flex;
+  flex-direction: column;  /* label on top, dropdown under */
+  gap: 8px;                /* space between label and dropdown */
+}
+
+.form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.role-select{
+width: 415;
+height: 48;
+opacity: 1;
+gap: 10px;
+border-width: 1px;
+border-radius: 5px;
+padding: 12px;
+color:#FFFFFF;
+border: 1px solid #E5E7EB;
+}
+
+
+/* Textarea */
+.textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 8px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: inherit;
+  resize: vertical;
+  box-sizing: border-box;
+  align-items: center; 
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.footer-link {
+  font-size: 11px;
+  color: #6c757d;
+  text-decoration: underline;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.submit-btn {
+ 
+  width: 90px;
+  height: 38px;
+  background: url("../assets/Submit.svg") no-repeat center;
+  background-size: contain;
+  border: none;
+  cursor: pointer;
+  opacity:1;
+}
+
+.save-btn{
+  width: 129px;
+  height: 38px;
+  background: url("../assets/Savedraft.svg") no-repeat center;
+  background-size: contain;
+  border: none;
+  cursor: pointer;
+  opacity:1;
+  align-items: right;
+}
+
+.section.save-section {
+  display: flex;
+  justify-content: flex-end;  /* pushes button to right */
+}
+
+.section.submit-section {
+  display: flex;
+  justify-content: flex-end; 
+  padding-top: 20px; /* pushes button to right */
+}
+
+
+/* Hover effects for buttons and link (subtle, no UI design change) */
+
+/* Link hover */
+.link:hover {
+  text-decoration: underline;   /* subtle underline */
+  opacity: 0.85;                /* slight dim */
+  cursor: pointer;
+}
+
+/* Add button hover */
+.add-btn:hover {
+  opacity: 0.85;                 /* soft hover */
+  transform: scale(1.02);        /* tiny scale */
+}
+
+/* Delete button hover */
+.delete-btn:hover img {
+  filter: brightness(0.85); /* slightly darker, not black */
+  transform: scale(1.05);   /* small pop effect */
+  transition: all 0.2s ease; /* smooth hover */
+}
+/* Save Draft button hover */
+.save-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* Submit button hover */
+.submit-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+.comment-box1 {
+  width: 100%;                  /* fill parent */
+  max-width: 1320px;              /* prevent overflow */
+  height: 90px;
+  border: 0.5px solid #d1d5db;  /* light gray border */
+  border-radius: 6px;
+  background-color: #ffffff;
+  padding: 16px;
+  resize: none;                  /* prevent manual resizing */
+  font-size: 14px;
+  color: #111827;
+  line-height: 1.5;
+  margin-top: 8px;
+  box-sizing: border-box; 
+      /* ✅ ensures padding stays inside width */
+}

@@ -1,0 +1,368 @@
+.containerapprove {
+  background: #F9FAFB;
+  padding: 0;
+  border-radius: 12px;
+  box-shadow: 0px;
+  max-width: 1440px;
+  max-height: 1711px;
+  padding-left: 24px;
+
+}
+
+.headerapprove {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #202224;
+ 
+}
+
+.headerapprove h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #101928;
+  font-style: bold;
+  margin-top: 20px;
+}
+
+.headerapprove button {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  color: #2F80ED;
+  transition: color 0.2s;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.headerapprove button:hover {
+  color: #EEEEEE;
+}
+
+.labelapprove {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: #202224;
+  margin-bottom: 0.5rem;
+  font-style: bold;
+}
+
+.selectwrapperapprove {
+  position: relative;
+  width: 100%;
+  max-width: 20rem;
+}
+
+.selectapprove {
+  width: 451px;
+  height: 48px;
+  padding: 12px;
+  border: 1px solid #E5E7EB;
+  border-radius: 5px;
+  background: #FFFFFF;
+  appearance: none;
+  outline: none;
+   padding-bottom: 10px;
+}
+
+.selectapprove:focus {
+  border-color: #EEEEEE;
+  box-shadow: #E5E7EB;
+   padding-bottom: 10px;
+}
+
+.sectionapprove {
+  margin-bottom: 20px;
+  padding-right: 24px;
+   font-size: 16px;
+}
+
+.sectionapproveh3 {
+  font-weight: 700;
+ 
+  font-style: bold;
+  font-size: 16px;
+  color: #101928;
+  padding-top: 20px;
+}
+.font{
+  font-size: 244px;
+}
+
+.cardapprove table {
+  border-collapse: collapse;  /* prevent double borders */
+  width: 100%;
+}
+
+.cardapprove table tr:last-child td {
+  border-bottom: none;  /* remove extra bottom border */
+}
+
+.cardapprove {
+  background: #fff;
+  border: 1px solid #d1d5db;   /* clean rectangle border */
+  border-radius: 8px;
+  overflow: hidden;            /* ensures table fits inside border */
+}
+.grid-5approve {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+ 
+  border-right:1px;
+  border-left: 1px; 
+  
+}
+
+.grid-2approve {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  
+}
+
+.label-small-approve{
+
+  display: flex;
+  font-size: 14px;
+  font-weight: 700;
+  color: #344054;
+  border-width: 1346px;/* width of the box */
+  height: 42px;  /* height of the box */ 
+  border: 1px solid #E4E7EC;/* visible border around the box */
+  background-color: #EFF6FF;/* background color */
+  box-sizing: border-box;
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-top: 12px;
+  border-right: none;
+  border-left: none;  /* 🔑 remove extra spacing */
+
+}
+
+.value-approve {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #4b5563;
+  border-width: 1346px;/* width of the box */
+  height: 42px;  /* height of the box */ 
+  border: 1px solid #E4E7EC;/* visible border around the box */
+  background-color: #FFFFFF;/* background color */
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-top: 12px;
+  border-right: none;
+  border-left: none;
+
+}
+
+
+/* View policies link */
+.view-policies {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  color: #606060;
+  font-size: 14px;
+ 
+}
+
+.policy-icon {
+  color: #606060;
+  margin-left: 24px;
+  width: 20px;
+  height: 20px;
+}
+
+.policy-link {
+  text-decoration: none;
+  color: inherit;
+  font-size: 0.9rem;
+}
+
+.policy-link:hover {
+  text-decoration: underline;
+}
+.action-buttons {
+  display: flex;
+  justify-content: flex-end;   /* buttons align to right */
+  gap: 12px;                   /* space between buttons */
+  margin-top: 50px;
+  margin-right: 20px;
+}
+
+.btn-reject {
+  padding: 10px 20px;
+  border: 1px solid #E4E7EC;
+  background-color: #fff;
+  color: #4b5563;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-reject:hover {
+  background-color: #f3f4f6; /* light gray hover */
+}
+
+.btn-approve {
+  padding: 10px 20px;
+  border: none;
+  background-color: #38AEE0;  /* ✅ Approve color */
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  max-width: 90px;
+  max-height: 38px;
+}
+
+.btn-approve:hover {
+  background-color: #259acb; /* darker blue on hover */
+}
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  width: 565px;          /* from Figma */
+  height: 26px;          /* from Figma */
+  gap: 10px;             /* space between box & text */
+  padding-left: 6px;    /* from Figma */
+  padding-right: 23px;   /* from Figma */
+}
+
+.checkbox-input {
+  width: 20px;
+  height: 20px;
+  accent-color: #38AEE0; /* ✅ blue tick color */
+  cursor: pointer;
+}
+
+.checkbox-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111827;        /* dark text */
+  cursor: pointer;
+}
+
+.save-draft-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;                         /* Space/200 → approx 8px */
+   width: 129px;                      /* Hug content */
+  height: 38px;                     /* Fixed from Figma */                /* Space/300 → approx 16px */
+  border: 1px solid #38AEE0;        /* border color */
+  background-color: #ffffff;        /* default white */
+  color: #38AEE0;                   /* text + icon */
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;               /* Radius/100 → approx 6px */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 1090px;
+  
+}
+
+.save-draft-btn:hover,
+.save-draft-btn:focus {
+  background-color: #38AEE0;        /* filled blue */
+  color: #ffffff;                   /* white text */
+}
+
+.save-draft-btn:hover .save-icon,
+.save-draft-btn:focus .save-icon {
+  color: #ffffff;                   /* white icon on hover */
+}
+
+.save-icon {
+  font-size: 18px;                  /* Medium icon size */
+  color: #38AEE0;                   /* default blue */
+  transition: color 0.2s ease;
+}
+.comment-section {
+  margin: 16px; /* spacing from surrounding */
+  padding-left: 0px;
+  padding-right: 0px;
+  padding-bottom: 12px;
+  border: 0.5px;
+  border-radius: 6px;
+  max-width: 1280px;
+  max-height: 90px;
+}
+
+.comment-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #000000;
+  font-size: bold;
+  margin-left:-0.3%;
+}
+
+.comment-box {
+  width: calc(100% + 5px);                  /* fill parent */
+  max-width: 1350px;              /* prevent overflow */
+  height: 90px;
+  border: 0.5px solid #d1d5db;  /* light gray border */
+  border-radius: 6px;
+  background-color: #ffffff;
+  padding: 16px;
+  
+  resize: none;                  /* prevent manual resizing */
+  font-size: 14px;
+  color: #111827;
+  line-height: 1.5;
+  margin-top: 8px;
+  box-sizing: border-box; 
+  margin-left: -10px;        /* ✅ ensures padding stays inside width */
+}
+
+.comment-box:focus {
+  outline: none;
+  border-color: #2563eb; /* blue focus border */
+  box-shadow: 0 0 0 1px #2563eb;
+}
+.link{
+  padding:7px;
+ 
+}
+.form-groupapprove{
+  margin-bottom: 20px;
+}
+
+.form-rowapprove {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.transfer-workflow {
+  width: 97%;             /* take full width of parent container */
+  display: flex;
+  justify-content: center; /* center the image horizontally */
+  align-items: center;     /* center vertically if height is fixed */
+  margin: 30px 0;
+  margin-bottom: 130px; 
+          /* spacing from above/below sections */
+}
+
+.transfer-workflow .transfer-img {
+  max-width: 100%;   /* scale down if image is too big */
+  height: auto;      /* preserve aspect ratio */
+  object-fit: contain;
+}
+
+
+
+
+
+
